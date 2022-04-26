@@ -6,7 +6,7 @@
 
 Mapping the below datasets onto one map
 
-* Who is the intended user? Both creatives and planners?
+* Who is the intended user? Creatives? Planners? Locals and visitors of the region looking for arts and culture?
 * A platform to connect resources to users, as well as a dataset for running analyses 
 
 ### Dataset 1: [Creative Ground](https://www.creativeground.org/)
