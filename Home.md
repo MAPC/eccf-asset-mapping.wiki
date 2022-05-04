@@ -14,6 +14,7 @@ Mapping the below datasets onto one map
 * A complementary resource to [NEFA's creative economy grants and programs](https://www.nefa.org/grants-programs/creative-economy)
 * A regional creative economy research database/asset map, available via API 
 * Access requested via [this survey](https://www.surveymonkey.com/r/CreativeGroundAPI) on 4/26/22 - KTN
+* Access also requested via [this survey](https://www.surveymonkey.com/r/CreativeGroundAPI) on 5/4/22 - TAMC
 
 ### Dataset 2: [Creative County](https://www.creativecounty.org/)
 * Essex's resource for arts and culture events, spaces, opportunities
