@@ -16,6 +16,8 @@ Mapping the below datasets onto one map
 * Access requested via [this survey](https://www.surveymonkey.com/r/CreativeGroundAPI) on 4/26/22 - KTN
 * Access also requested via [this survey](https://www.surveymonkey.com/r/CreativeGroundAPI) on 5/4/22 - TAMC
 
+Sample data request from Creative Ground API [here](https://live-cg-d8.pantheonsite.io/jsonapi/index/profile-search?filter%5Bdiscipline%5D%5Bcondition%5D%5Bpath%5D=combined_disciplines&filter%5Bdiscipline%5D%5Bcondition%5D%5Boperator%5D=IN&filter%5Bdiscipline%5D%5Bcondition%5D%5Bvalue%5D%5B0%5D=5876&sort=-field_profile_score%2C-changed&page%5Blimit%5D=10&page%5Boffset%5D=0&include=field_profile_image.field_profile_media.field_media_image%2Cfield_profile_image.field_profile_media.field_thumbnail_image%2Cfield_institution_business_type%2Cfield_primary_discipline&fields%5Bnode--profile%5D=title%2Cbody%2Cpath%2Cfield_physical_address%2Cfield_geolocation_data%2Cfield_profile_image%2Cfield_institution_business_type%2Cfield_primary_discipline&fields%5Bparagraph--profile_image%5D=field_profile_media%2Cstyled_teaser_image&fields%5Bmedia--image%5D=field_media_image%2Cfield_thumbnail_image%2Cfield_crop%2Cfield_zoom&fields%5Bfile--file%5D=uri&fields%5Btaxonomy_term--institution_business_type%5D=name&fields%5Btaxonomy_term--discipline%5D=name).
+
 ### Dataset 2: [Creative County](https://www.creativecounty.org/)
 * Essex's resource for arts and culture events, spaces, opportunities
 * Made by our partners and potential future project funders Essex County Community Foundation (ECCF)
